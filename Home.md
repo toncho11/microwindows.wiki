@@ -5,6 +5,11 @@ Contains details on how to use the nxdsktop dekstop environment and its subproje
 * While viewing/editing a text file:
   * CTRL+X - closes an open file in text editor. The editor will propose to save the file.
   * CTRL+W - save file
-  * [Complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined)
+
+## Editing a file
+By default a `edit` is used, but this can be changed to `vi` for example. `edit` is a clone of mined editor from Minix and vi is a version of Elvis editor which is clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) for edit/mined, currently the default editor.
+
+## Viewing images
+There are 3 color modes:
 
 
