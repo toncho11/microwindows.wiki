@@ -4,6 +4,7 @@ Contains details on how to use the nxdsktop dekstop environment and its subproje
 * CTRL+A - force closes nxdsktop and Nano X
 * While view/editing a file:
   * CTRL+X - closes an open file in text editor. The editor will propose to save the file.
-  * more commands: https://github.com/ghaerr/elks/blob/adaa9a2cba8fe817afda4e3d31225bd60a814ab9/elkscmd/man/man1/edit.1
+  * CTRL+S - save file
+  * [Complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined)
 
 
