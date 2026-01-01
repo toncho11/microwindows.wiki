@@ -1,6 +1,6 @@
 # nxdsktop help
 Contains details on how to use the nxdsktop dekstop environment and its subprojects such as nxjpeg.
-## Quick keyboard shortcuts:
+## Quick keyboard shortcuts
 * CTRL+A - force closes nxdsktop and Nano X
 * While viewing/editing a text file:
   * CTRL+X - closes an open file in text editor. The editor will propose to save the file.
@@ -11,5 +11,8 @@ By default a `edit` is used, but this can be changed to `vi` for example. `edit`
 
 ## Viewing images
 There are 3 color modes:
+  * 4 color gray
+  * 8 color gray
+  * 16 color EGA
 
 
