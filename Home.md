@@ -7,7 +7,7 @@ Contains details on how to use the nxdsktop dekstop environment and its subproje
   * CTRL+W - save file
 
 ## Editing a file
-By default a `edit` is used, but this can be changed to `vi` for example. `edit` is a clone of mined editor from Minix and vi is a version of Elvis editor which is clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) for edit/mined, currently the default editor.
+By default a `edit` is used, but this can be changed to `vi` for example. In ELKS `edit` is a clone of mined editor from Minix. The vi in ELKS is a version of Elvis editor which is clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) of edit/mined, currently the default editor in nxdsktop.
 
 ## Viewing images
 There are 3 color modes:
