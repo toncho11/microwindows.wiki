@@ -14,6 +14,7 @@ There are 3 color modes:
   * 4 color gray
   * 8 color gray
   * 16 color EGA
+
 There are 3 levels of smoothing, level 1 is the default. There are also 2 modes of rendering - per MCU and per band.
 
 ## Limitations
