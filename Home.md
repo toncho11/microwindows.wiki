@@ -6,7 +6,7 @@ Contains details on how to use the nxdsktop dekstop environment and its subproje
   * CTRL+X - closes an open file in text editor. The editor will propose to save the file.
   * CTRL+W - save file
 
-## Editing a file
+## Editing a file (draft)
 By default the `edit` editor is used, but this can be changed to `vi` for example. In ELKS `edit` is a clone of [Mined](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/master/minix/usr.bin/mined) editor from Minix. The vi in ELKS is a version of Elvis editor which is clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) of edit/mined, currently the default editor in nxdsktop.
 
 ## Viewing images
