@@ -18,5 +18,5 @@ There are 3 color modes:
 ## Limitations
  * You can not use more than one select or message box dialog in the same time
  * All applications and dialogs will be on top of the start menu (can not be improved)
- * Using nxjpeg with 8 colors will affect an already rendered jpg image in 16 colors
+ * Using nxjpeg with 8 gray colors will affect an already rendered jpg image in 16 colors
 
