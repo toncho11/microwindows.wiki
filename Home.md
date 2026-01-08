@@ -1,4 +1,4 @@
-# nxdsktop help
+# NXDSKTOP help
 Contains details on how to use the nxdsktop dekstop environment and its subprojects such as nxjpeg.
 
 ## Starting
