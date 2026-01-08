@@ -1,5 +1,8 @@
 # nxdsktop help
 Contains details on how to use the nxdsktop dekstop environment and its subprojects such as nxjpeg.
+
+## Starting
+Check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting)
 ## Quick keyboard shortcuts
 * CTRL+A - force closes nxdsktop and Nano X
 * While viewing/editing a text file:
@@ -21,4 +24,5 @@ There are 3 levels of smoothing, level 1 is the default. There are also 2 modes 
  * You can not use more than one select or message box dialog in the same time
  * All applications and dialogs will be on top of the start menu (can not be improved)
  * Using nxjpeg with 8 gray colors will affect an already rendered jpg image in 16 colors
+ * Currently "view .jpg 8 color gray" is unsupported on PC-98 
 
