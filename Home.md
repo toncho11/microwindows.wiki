@@ -2,7 +2,7 @@
 Contains details on how to use the NXDSKTOP desktop environment and its subprojects such as nxjpeg.
 
 ## Starting
-Please check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting].(https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting)
+Please check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting).
 ## Quick keyboard shortcuts
 * CTRL+A - force closes nxdsktop and Nano X
 * While viewing/editing a text file:
