@@ -22,7 +22,7 @@ There are 3 levels of smoothing, level 1 is the default. There are also 2 modes 
 ```
 convert input.png -resize 400x400\> -colorspace RGB -strip -sampling-factor 1x1 -define jpeg:dct-method=integer -quality 85 -interlace none -depth 8 -type truecolor -compress JPEG output.jpg
 ```
-So the above command converts a .png image to .jpg, the image size is reduced to 400x400 and the rest of the parameters help with compatibility with the jpg format supported by nxjpeg.
+So the above command converts a .png image to .jpg, the image size is reduced to 400x400 and the rest of the parameters help with compatibility with the jpg format implemented in nxjpeg.
 
 ## Limitations
  * You can not use more than one select or message box dialog in the same time
