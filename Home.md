@@ -4,7 +4,7 @@ Contains details on how to use the NXDSKTOP desktop environment and its subproje
 ## Starting
 Please check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`.
 ## Quick keyboard shortcuts
-* CTRL+A - force closes nxdsktop and Nano X
+* CTRL+A - force closes nxdsktop and Nano X, better use 'Exit to Terminal' menu entry.
 * While viewing/editing a text file:
   * CTRL+X - closes an open file in text editor. The editor will propose to save the file.
   * CTRL+W - save file
