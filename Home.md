@@ -18,7 +18,7 @@ There are 3 color modes:
   * 8 color gray (uses palette change)
   * 16 color EGA
 
-There are 3 levels of smoothing. Level 1 is the default and level 0 disables smoothing. There are also 2 modes of rendering - per MCU and per band. nxjpeg has a log file `/tmp/nxjpeg.log`. All the documentation about nxjpeg is in the source file [nxjpeg.c](https://github.com/toncho11/microwindows/edit/image_view/src/demos/nanox/nxjpeg.c). In the file, it is explained that an image needs certain adaptation in order to be used with nxjpeg under ELKS: 
+There are 3 levels of smoothing. Level 1 is the default and level 0 disables smoothing. There are also 2 modes of rendering - per MCU and per band. nxjpeg has a log file `/tmp/nxjpeg.log`. All the documentation about nxjpeg is in the source file [nxjpeg.c](https://github.com/toncho11/microwindows/blob/start_menu/src/demos/nanox/nxjpeg.c). In the file, it is explained that an image needs certain adaptation in order to be used with nxjpeg under ELKS: 
 ```
 convert input.png -resize 400x400\> -colorspace RGB -strip -sampling-factor 1x1 -define jpeg:dct-method=integer -quality 85 -interlace none -depth 8 -type truecolor -compress JPEG output.jpg
 ```
