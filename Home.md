@@ -18,7 +18,11 @@ There are 3 color modes:
   * 8 color gray
   * 16 color EGA
 
-There are 3 levels of smoothing, level 1 is the default. There are also 2 modes of rendering - per MCU and per band.
+There are 3 levels of smoothing, level 1 is the default. There are also 2 modes of rendering - per MCU and per band. nxjpeg has a log file `/tmp/nxjpeg.log`. All the documentation about nxjpeg is in the source file [nxjpeg.c](https://github.com/toncho11/microwindows/edit/image_view/src/demos/nanox/nxjpeg.c). In the file, it is explained that an image need certain adaptation: 
+```
+convert input.png -resize 400x400\> -colorspace RGB -strip -sampling-factor 1x1 -define jpeg:dct-method=integer -quality 85 -interlace none -depth 8 -type truecolor -compress JPEG output.jpg
+```
+So the above command converts a .png image to .jpg, the image size is reduced to 400x400 and the rest of the parameters help with compatibility with the jpg format supported by nxjpeg.
 
 ## Limitations
  * You can not use more than one select or message box dialog in the same time
