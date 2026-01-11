@@ -25,9 +25,9 @@ convert input.png -resize 400x400\> -colorspace RGB -strip -sampling-factor 1x1 
 So the above command converts a .png image to .jpg, the image size is reduced to 400x400 and the rest of the parameters help with compatibility with the jpg format implemented in nxjpeg.
 
 ## Limitations
- * You can not use more than one select or message box dialog in the same time
+ * You can not use more than one file select or message box dialog in the same time
  * All applications and dialogs will be on top of the start menu (can not be improved)
- * Using nxjpeg with 8 gray colors will affect an already rendered jpg image in 16 colors
- * Currently "view .jpg 8 color gray" is unsupported on PC-98
- * Image rendering can be (very) slow. It will be optimized in the future.
+ * Using nxjpeg in 8 gray colors mode will affect an already rendered jpg image in 16 colors
+ * Currently 8 gray colors mode is unsupported on PC-98
+ * Image rendering can be (very) slow. It will be optimized in the future
 
