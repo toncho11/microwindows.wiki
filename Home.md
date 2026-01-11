@@ -12,7 +12,7 @@ Check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) and [
 ## Editing a file 
 By default the `edit` editor is used, but this can be changed to `vi` for example. In ELKS `edit` is a clone of [Mined](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/master/minix/usr.bin/mined) editor from Minix. The vi in ELKS is a version of Elvis editor which is clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) of edit/mined, currently the default editor in nxdsktop.
 
-## Viewing images (draft)
+## Viewing images
 There are 3 color modes:
   * 4 color gray
   * 8 color gray (uses palette change)
