@@ -15,7 +15,7 @@ By default the `edit` editor is used, but this can be changed to `vi` for exampl
 ## Viewing images (draft)
 There are 3 color modes:
   * 4 color gray
-  * 8 color gray
+  * 8 color gray (uses palette change)
   * 16 color EGA
 
 There are 3 levels of smoothing, level 1 is the default. There are also 2 modes of rendering - per MCU and per band. nxjpeg has a log file `/tmp/nxjpeg.log`. All the documentation about nxjpeg is in the source file [nxjpeg.c](https://github.com/toncho11/microwindows/edit/image_view/src/demos/nanox/nxjpeg.c). In the file, it is explained that an image need certain adaptation: 
