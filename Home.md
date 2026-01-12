@@ -28,6 +28,6 @@ So the above command converts a .png image to .jpg, the image size is reduced to
  * You can not use more than one file select or message box dialog in the same time
  * All applications and dialogs will be on top of the start menu (can not be improved)
  * Using nxjpeg in 8 gray colors mode will affect an already rendered jpg image in 16 colors
- * Currently 8 gray colors mode is unsupported on PC-98
+ * Currently 8 gray colors mode might be problematic on the PC-98 achitecture. It does not crash, but colors might not be the 8 gray colors that it is designed for
  * Image rendering can be (very) slow. It will be optimized in the future
 
