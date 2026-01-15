@@ -2,7 +2,8 @@
 Contains details on how to use the NXDSKTOP desktop environment and its subprojects such as nxjpeg.
 
 ## Starting
-Please check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`.
+Use `nxdsktop` or `nxdsktop -s` for slow systems. The "-s" option will disable the free memory display. This will reduce the number of redraws.
+Please also check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`.
 ## Quick keyboard shortcuts
 * CTRL+A - force closes nxdsktop and Nano X, better use 'Exit to Terminal' menu entry.
 * While viewing/editing a text file:
