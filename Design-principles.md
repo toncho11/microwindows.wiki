@@ -12,9 +12,9 @@ Protocol:
 As we are targeting slow systems, we need to minimize the UI freeze by allowing other process be able to take control. This is achieved by using:
 
 * non blocking main loop for events from the Nano X server
-* a task is separated in several sub tasks:
+* a task is separated in several subtasks:
     * launching a dialog
     * pooling for the result from the dialog, reading the result
     * processing the result and using the result for another process launch 
 
-So the idea is that each sub task could be executed in a different iteration of the main loop. This adds time breaks between the sub tasks and helps prevent the user from perceiving a UI freeze.
+So the idea is that each subtask could be executed in a different iteration of the main loop. This adds time breaks between the subtasks and helps prevent the user from perceiving a UI freeze.
