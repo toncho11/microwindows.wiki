@@ -14,7 +14,7 @@ As we are targeting slow systems, we need to minimize the UI freeze by allowing 
 
 * non blocking main loop for events from the Nano X server
 * a task is separated in several subtasks:
-    * launching a dialog
+    * launching a dialog (dapp)
     * pooling for the result from the dialog, reading the result
     * processing the result and using the result for another process launch 
 
