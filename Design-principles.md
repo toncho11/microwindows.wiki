@@ -8,7 +8,7 @@ Protocol:
 * otherwise it returns data such as for example the file selected
 * in the case of Yes/No dialog "yes", "no" or "[]" are returned. "[]" is in the case X is pressed. In the case of "OK" then "ok" is returned.
 
-## Executing tasks
+## Dividing into subtasks
 
 As we are targeting slow systems, we need to minimize the UI freeze by allowing other process be able to take control. This is achieved by using:
 
