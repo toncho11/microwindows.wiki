@@ -1,7 +1,7 @@
 Here are the design principles of NXDSKTOP:
 
 ## It uses applications for dialogs called "dapps" 
-A dapp is a Nano X application that acts a user dialog such as File/Folder select, Message Box, etc.
+A dapp is a Nano X application that acts a user dialog such as File/Folder select, Message Box, etc. They receive input via stdin (argv/argc).
 
 Protocol:
 * if a dapp is canceled (either X button or "Cancel" button) the dapp returns "[]" on stdout (prints "[]")
