@@ -1,6 +1,7 @@
 Here are the design principles of NXDSKTOP.
 
 ## It uses applications for dialogs called "dapps" 
+A dapp is Nano X application.
 
 Protocol:
 * if a dapp is canceled (either X button or "Cancel" button) the dapp returns "[]" on stdout (prints "[]")
