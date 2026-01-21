@@ -1,4 +1,4 @@
-Here are the design principles of NXDSKTOP.
+Here are the design principles of NXDSKTOP:
 
 ## It uses applications for dialogs called "dapps" 
 A dapp is a Nano X application.
