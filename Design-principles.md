@@ -18,4 +18,4 @@ As we are targeting slow systems, we need to minimize the UI freeze by allowing 
     * pooling for the result from the dialog, reading the result
     * processing the result and using the result for another process launch 
 
-So the idea is that each subtask could be executed in a different iteration of the main loop. This adds time breaks between the subtasks and helps prevent the user from perceiving a UI freeze.
+So the main idea is that each subtask could be executed in a different iteration of the main loop. This adds time breaks between the subtasks and helps prevent the user from perceiving a UI freeze.
