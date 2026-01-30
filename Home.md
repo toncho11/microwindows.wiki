@@ -3,7 +3,7 @@ Contains details on how to use the NXDSKTOP desktop environment and its subproje
 
 ## Starting
 Use `nxdsktop` or `nxdsktop -s` for slow systems. The "-s" option will disable the free memory display. This will reduce the number of redraws.
-Please also check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`. PS2 mouse is also supported with `export MOUSE_TYPE=ps2`.
+Please also check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`. PS2 mouse is also supported with `export MOUSE_TYPE=ps2`. You can also set `init=/bin/nxdsktop` in /bootopts to directly boot to NXDSKTOP. This also saves memory, but you won't be able to use "Exit to Terminal". Also you need to configure the mouse (MOUSE_TYPE and MOUSE_PORT) in /bootopts.
 ## Quick keyboard shortcuts
 * CTRL+A - force closes nxdsktop and Nano X, better use 'Exit to Terminal' menu entry.
 * While viewing/editing a text file:
