@@ -1,7 +1,7 @@
 Here are the design principles of NXDSKTOP:
 
 ## It uses applications for dialogs called "dapps" 
-A dapp is a Nano X application that acts a user dialog such as File/Folder select, Message Box, etc. They receive input via stdin (argv/argc) and output result via stdout (they print in the console).
+A dapp is a Nano X application that acts as a user dialog such as File/Folder select, Message Box, etc. They receive input via stdin (argv/argc) and output result via stdout (they print in the console).
 
 Protocol:
 * if a dapp is canceled (either X button or "Cancel" button) the dapp returns "[]" on stdout (prints "[]")
@@ -12,7 +12,7 @@ Protocol:
 
 As we are targeting slow systems, we need to minimize the UI freeze by allowing other process be able to take control. This is achieved by using:
 
-* non blocking main loop for events from the Nano X server
+* non-locking main loop for events from the Nano X server
 * a task is separated in several subtasks:
     * launching a dialog (dapp)
     * pooling for the result from the dialog, reading the result
