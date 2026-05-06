@@ -2,8 +2,9 @@
 Contains details on how to use the NXDSKTOP desktop environment and its subprojects such as nxjpeg.
 
 ## Starting
-Use `nxdsktop` or `nxdsktop -s` for slow systems. The "-s" option will disable the free memory display. This will reduce the number of UI redraws.
-Please also check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`. You can also set `init=/bin/nxdsktop` in /bootopts to directly boot into NXDSKTOP. This also saves memory, but you won't be able to use "Exit to Terminal" menu item. Also you need to configure the mouse (MOUSE_TYPE and MOUSE_PORT) in /bootopts.
+* Use `nxdsktop` or `nxdsktop -s` for slow systems. The "-s" option will disable the free memory display. This will reduce the number of UI redraws.
+* Please also check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`. 
+* You can also set `init=/bin/nxdsktop` in /bootopts to directly boot into NXDSKTOP. This also saves memory, but you won't be able to use "Exit to Terminal" menu item. Also you need to configure the mouse (MOUSE_TYPE and MOUSE_PORT) in /bootopts. But there might be some problems when using nxterm because of the start-up configuration that now is being bypassed.
 ## Quick keyboard shortcuts
 * CTRL+A - force closes nxdsktop and Nano X, better use 'Exit to Terminal' menu entry.
 * While viewing/editing a text file:
