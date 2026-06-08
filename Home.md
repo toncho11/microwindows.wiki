@@ -14,6 +14,8 @@ Contains details on how to use the NXDSKTOP desktop environment and its subproje
 ## Editing a file 
 By default the `edit` editor is used, but this can be changed to `vi` for example. In ELKS `edit` is a clone of [Mined](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/master/minix/usr.bin/mined) editor from Minix. The vi in ELKS is a version of Elvis editor which is clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) of edit/mined, currently the default editor in nxdsktop.
 
+A new app called nxedit that uses the Nano-X API is almost ready. Nxedit will replace `edit` in the future.
+
 ## Viewing images
 There are 3 color modes:
   * 4 color gray
