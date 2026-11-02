@@ -12,9 +12,9 @@ Contains details on how to use the NXDSKTOP desktop environment and its subproje
   * CTRL+W - save file
 
 ## Editing a file 
-By default the `edit` editor is used, but this can be changed to `vi` for example. In ELKS `edit` is a clone of [Mined](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/master/minix/usr.bin/mined) editor from Minix. The vi in ELKS is a version of Elvis editor which is clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) of edit/mined, currently the default editor in nxdsktop.
+By default the `edit` editor is used, but this can be changed to `vi` for example. In ELKS `edit` is a clone of [Mined](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/master/minix/usr.bin/mined) editor from Minix. The vi in ELKS is a version of Elvis editor which is a clone of vi. Here is a [complete list of commands](https://github.com/ghaerr/elks/wiki/Editors-in-ELKS#a-complete-list-of-commands-for-editmined) of edit/mined, currently the default editor in nxdsktop.
 
-A new app called nxedit that uses the Nano-X API is almost ready. Nxedit will replace `edit` in the future.
+A new app called `nxedit` that uses the Nano-X API is almost ready. Nxedit will replace `edit` in the future.
 
 ## Viewing images
 There are 3 color modes:
@@ -31,7 +31,7 @@ So the above command converts a .png image to .jpg, the image size is reduced to
 ## Limitations
  * You can not use more than one file select or message box dialog in the same time
  * All applications and dialogs will be on top of the start menu (can not be improved)
- * Using nxjpeg in 8 gray colors mode will affect an already rendered jpg image in 16 colors
+ * Using `nxjpeg` in 8 gray colors mode will affect an already rendered jpg image in 16 colors
  * Currently 8 gray colors mode might be problematic on the PC-98 achitecture. It does not crash, but colors might not be the 8 gray colors that it is designed for
  * Image rendering can be (very) slow. It will be optimized in the future
 
