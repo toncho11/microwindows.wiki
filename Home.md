@@ -5,6 +5,11 @@ Contains details on how to use the NXDSKTOP desktop environment and its subproje
 * You need to configure mouse support first. Please check [Nano X on ELKS](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X) instructions and [Troubleshooting](https://github.com/ghaerr/elks/wiki/Nano%E2%80%90X#troubleshooting). The two most common problems are incorrect serial mouse configuration and already existing `/tmp/nxsock`.
 * Use `nxdsktop` or `nxdsktop -s` for slow systems. The "-s" option will disable the free memory display. This will reduce the number of UI redraws.
 * You can also set `init=/bin/nxdsktop` in /bootopts to directly boot into NXDSKTOP. This also saves memory, but you won't be able to use "Exit to Terminal" menu item. Also you need to configure the mouse (MOUSE_TYPE and MOUSE_PORT) in /bootopts. But there might be some problems while using nxterm because of the start-up configuration that now is being bypassed.
+
+### Alternative start
+
+If you need to start heavy nano X app such as [luagfx](https://github.com/RetroBlit/luagfx) then you can use: `nano-x & nxdsktop & another_nanox_app`. This command has the effect that it avoids a memory peak cause by the current implementation of fork in ELKS.
+
 ## Quick keyboard shortcuts
 * CTRL+A - force closes nxdsktop and Nano X, better use 'Exit to Terminal' menu entry.
 * While viewing/editing a text file:
